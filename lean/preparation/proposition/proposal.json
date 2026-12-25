@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "If x mod 2 = 0 then a(x) = floor(x^(1/3))",
+      "id": "even",
+      "lean_fragment": "if x % 2 = 0 then x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "else a(x) = floor(x^(4/3))",
+      "id": "odd",
+      "lean_fragment": "else x ^ 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "floor(x^(1/3))",
+      "id": "lower",
+      "lean_fragment": "y ^ 3 ≤ radicand",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "floor(x^(4/3))",
+      "id": "upper",
+      "lean_fragment": "radicand < (y + 1) ^ 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "reach 1",
+      "id": "initial",
+      "lean_fragment": "| 0 => n = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "number of iterations that n requires to reach 1",
+      "id": "step",
+      "lean_fragment": "| k + 1 => ∃ y : Nat, oeis383135_step n y ∧ oeis383135_hits y k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all starting x > 0",
+      "id": "positive",
+      "lean_fragment": "∀ x : Nat, 1 ≤ x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "eventually reach 1",
+      "id": "reaches",
+      "lean_fragment": "∃ k : Nat, oeis383135_hits x k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Tested for x <= 7892481.",
+      "id": "bound",
+      "lean_fragment": "x ≤ 7892481",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-876b44c68199c250d646921210febbc7f37e3dca",
+  "reading": {
+    "en": {
+      "contribution": "The finite statement asks for a certificate covering every tested starting value. The integer formulation avoids rounding errors even on very large intermediate values.",
+      "credit": "James C. McMahon added the conjecture and test range to the OEIS entry he wrote with Vikram Prasad. Prasad introduced the map and supplied the Python code. McMahon supplied the table and Mathematica code. Sudharsan Rajendiran stated the general problem in Lean in Open Math Agents.",
+      "motivation": "Some trajectories grow very large before they fall. Can one certify termination over the exact range reported in the entry?",
+      "statement": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd. Write $F^0(x)=x$ and $F^{k+1}(x)=F^k(F(x))$.\n\nFor every integer $1\\le x\\le 7{,}892{,}481$, there is an integer $k\\ge0$ such that $F^k(x)=1$.",
+      "title": "The tested range of the cube root juggler map"
+    },
+    "zh": {
+      "contribution": "有限命题要求逐一覆盖原文测试的所有起点。整数表述能避免很大的中间值带来的舍入误差。",
+      "credit": "James C. McMahon 在与 Vikram Prasad 合著的 OEIS 条目中补入猜想和测试范围。Prasad 提出映射并提供 Python 程序。McMahon 提供数表和 Mathematica 程序。Sudharsan Rajendiran 在 Open Math Agents 中用 Lean 写出一般问题。",
+      "motivation": "有些轨道在回落前会增长到很大的数。能否严格核实原文测试范围内的每一个起点都能到达一？",
+      "statement": "对正整数 $x$，若 $x$ 为偶数，令 $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$，若 $x$ 为奇数，令 $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$。规定 $F^0(x)=x$，$F^{k+1}(x)=F^k(F(x))$。\n\n对每个整数 $1\\le x\\le 7{,}892{,}481$，都存在整数 $k\\ge0$ 使得 $F^k(x)=1$。",
+      "title": "立方根杂耍映射在原文测试范围内的收敛性"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-001932-0D10-JugglerCubeRootStoppingTimes",
+  "review_scope": {
+    "boundary_cases": "Both endpoints are included. One takes zero steps. The upper bound applies only to the start. Neither later values nor hitting times are capped.",
+    "correspondence": {
+      "conclusion": "For each starting state in the indicated domain some finite iterate is one.",
+      "correspondence": "Use the current state itself for an even state and its fourth power for an odd state. The two inequalities give the unique integer floor of its radicand's real cube root because cubing is strictly increasing on nonnegative reals. Both radicands are positive for positive inputs. With zero steps the input must already be one. At a successor step the predicate takes the unique next state and reduces the step count by one. Existence of a natural step count means exactly that the negative sentinel is never needed in the stated domain.",
+      "definitions": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd.",
+      "hypotheses": "All integers from one through 7892481 inclusive.",
+      "reviewer": "site-review-LAVOjJxnS6k-TiaRJGFLaxWj9s4aRNCpaQQbL80s0D8",
+      "scope": "Both endpoints are included. One takes zero steps. The upper bound applies only to the start. Neither later values nor hitting times are capped.",
+      "source_statement": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd. Write $F^0(x)=x$ and $F^{k+1}(x)=F^k(F(x))$.\n\nFor every integer $1\\le x\\le 7{,}892{,}481$, there is an integer $k\\ge0$ such that $F^k(x)=1$."
+    },
+    "dependencies": "Natural number arithmetic, parity, order, powers and recursion on the number of steps.",
+    "domains": "Positive integer dynamics with natural step counts.",
+    "nonvacuity": "One is already at the target. Two reaches one after one step. Three passes through four before reaching one.",
+    "preparer": "site-publication-876b44c68199c250d646921210febbc7f37e3dca",
+    "reviewer": "site-review-LAVOjJxnS6k-TiaRJGFLaxWj9s4aRNCpaQQbL80s0D8",
+    "source_sha256": "35ae639d98cf0cd6e0f92c51b3bca727cb0888dc06b9a44b24f1c49bd4728f6a",
+    "target_digest": "2ba2127d400e9218e2122a6983bb22fd14f7f9f92f3019d07be9a3ac534301a3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "James C. McMahon"
+    ],
+    "locator": "OEIS A383135, revision twenty-four, lines five through seven, reported test in the second sentence of line seven.",
+    "path": "README.md",
+    "prior_credit": "James C. McMahon added the conjecture and test range to the OEIS entry he wrote with Vikram Prasad. Prasad introduced the map and supplied the Python code. McMahon supplied the table and Mathematica code. Sudharsan Rajendiran stated the general problem in Lean in Open Math Agents.",
+    "revision": "876b44c68199c250d646921210febbc7f37e3dca",
+    "sha256": "35ae639d98cf0cd6e0f92c51b3bca727cb0888dc06b9a44b24f1c49bd4728f6a"
+  },
+  "source_digest": "35ae639d98cf0cd6e0f92c51b3bca727cb0888dc06b9a44b24f1c49bd4728f6a",
+  "sources": {
+    "README.md": {
+      "sha256": "35ae639d98cf0cd6e0f92c51b3bca727cb0888dc06b9a44b24f1c49bd4728f6a"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Basic\n\ndef oeis383135_step (x y : Nat) : Prop :=\n  let radicand := if x % 2 = 0 then x else x ^ 4\n  y ^ 3 ≤ radicand ∧ radicand < (y + 1) ^ 3\n\ndef oeis383135_hits (n : Nat) : Nat → Prop\n  | 0 => n = 1\n  | k + 1 => ∃ y : Nat, oeis383135_step n y ∧ oeis383135_hits y k\n\ndef wishpool_target_prop : Prop :=\n  ∀ x : Nat, 1 ≤ x → x ≤ 7892481 → ∃ k : Nat, oeis383135_hits x k\n",
+    "state": "preparing",
+    "target_digest": "2ba2127d400e9218e2122a6983bb22fd14f7f9f92f3019d07be9a3ac534301a3"
+  },
+  "target_id": "proposition"
+}
