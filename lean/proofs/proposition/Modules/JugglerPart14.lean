@@ -1,0 +1,126 @@
+import JugglerBase
+
+namespace Juggler
+
+theorem c1726464 : block 3452931 2048 = true := by decide +kernel
+theorem c1728512 : block 3457027 2048 = true := by decide +kernel
+theorem c1730560 : block 3461123 2048 = true := by decide +kernel
+theorem c1732608 : block 3465219 2048 = true := by decide +kernel
+theorem c1734656 : block 3469315 2048 = true := by decide +kernel
+theorem c1736704 : block 3473411 2048 = true := by decide +kernel
+theorem c1738752 : block 3477507 2048 = true := by decide +kernel
+theorem c1740800 : block 3481603 2048 = true := by decide +kernel
+theorem c1742848 : block 3485699 2048 = true := by decide +kernel
+theorem c1744896 : block 3489795 2048 = true := by decide +kernel
+theorem c1746944 : block 3493891 2048 = true := by decide +kernel
+theorem c1748992 : block 3497987 2048 = true := by decide +kernel
+theorem c1751040 : block 3502083 2048 = true := by decide +kernel
+theorem c1753088 : block 3506179 2048 = true := by decide +kernel
+theorem c1755136 : block 3510275 2048 = true := by decide +kernel
+theorem c1757184 : block 3514371 2048 = true := by decide +kernel
+theorem c1759232 : block 3518467 2048 = true := by decide +kernel
+theorem c1761280 : block 3522563 2048 = true := by decide +kernel
+theorem c1763328 : block 3526659 2048 = true := by decide +kernel
+theorem c1765376 : block 3530755 2048 = true := by decide +kernel
+theorem c1767424 : block 3534851 2048 = true := by decide +kernel
+theorem c1769472 : block 3538947 2048 = true := by decide +kernel
+theorem c1771520 : block 3543043 2048 = true := by decide +kernel
+theorem c1773568 : block 3547139 2048 = true := by decide +kernel
+theorem c1775616 : block 3551235 2048 = true := by decide +kernel
+theorem c1777664 : block 3555331 2048 = true := by decide +kernel
+theorem c1779712 : block 3559427 2048 = true := by decide +kernel
+theorem c1781760 : block 3563523 2048 = true := by decide +kernel
+theorem c1783808 : block 3567619 2048 = true := by decide +kernel
+theorem c1785856 : block 3571715 2048 = true := by decide +kernel
+theorem c1787904 : block 3575811 2048 = true := by decide +kernel
+theorem c1789952 : block 3579907 2048 = true := by decide +kernel
+theorem c1792000 : block 3584003 2048 = true := by decide +kernel
+theorem c1794048 : block 3588099 2048 = true := by decide +kernel
+theorem c1796096 : block 3592195 2048 = true := by decide +kernel
+theorem c1798144 : block 3596291 2048 = true := by decide +kernel
+theorem c1800192 : block 3600387 2048 = true := by decide +kernel
+theorem c1802240 : block 3604483 2048 = true := by decide +kernel
+theorem c1804288 : block 3608579 2048 = true := by decide +kernel
+theorem c1806336 : block 3612675 2048 = true := by decide +kernel
+theorem c1808384 : block 3616771 2048 = true := by decide +kernel
+theorem c1810432 : block 3620867 2048 = true := by decide +kernel
+theorem c1812480 : block 3624963 2048 = true := by decide +kernel
+theorem c1814528 : block 3629059 2048 = true := by decide +kernel
+theorem c1816576 : block 3633155 2048 = true := by decide +kernel
+theorem c1818624 : block 3637251 2048 = true := by decide +kernel
+theorem c1820672 : block 3641347 2048 = true := by decide +kernel
+theorem c1822720 : block 3645443 2048 = true := by decide +kernel
+theorem c1824768 : block 3649539 2048 = true := by decide +kernel
+theorem c1826816 : block 3653635 2048 = true := by decide +kernel
+theorem c1828864 : block 3657731 2048 = true := by decide +kernel
+theorem c1830912 : block 3661827 2048 = true := by decide +kernel
+theorem c1832960 : block 3665923 2048 = true := by decide +kernel
+theorem c1835008 : block 3670019 2048 = true := by decide +kernel
+theorem c1837056 : block 3674115 2048 = true := by decide +kernel
+theorem c1839104 : block 3678211 2048 = true := by decide +kernel
+theorem c1841152 : block 3682307 2048 = true := by decide +kernel
+theorem c1843200 : block 3686403 2048 = true := by decide +kernel
+theorem c1845248 : block 3690499 2048 = true := by decide +kernel
+theorem c1847296 : block 3694595 2048 = true := by decide +kernel
+
+theorem r1726464_1730560 : Chunk 1726464 1730560 := join (fromBlock 1726464 1728512 c1726464) (fromBlock 1728512 1730560 c1728512)
+theorem r1730560_1734656 : Chunk 1730560 1734656 := join (fromBlock 1730560 1732608 c1730560) (fromBlock 1732608 1734656 c1732608)
+theorem r1734656_1738752 : Chunk 1734656 1738752 := join (fromBlock 1734656 1736704 c1734656) (fromBlock 1736704 1738752 c1736704)
+theorem r1738752_1742848 : Chunk 1738752 1742848 := join (fromBlock 1738752 1740800 c1738752) (fromBlock 1740800 1742848 c1740800)
+theorem r1742848_1746944 : Chunk 1742848 1746944 := join (fromBlock 1742848 1744896 c1742848) (fromBlock 1744896 1746944 c1744896)
+theorem r1746944_1751040 : Chunk 1746944 1751040 := join (fromBlock 1746944 1748992 c1746944) (fromBlock 1748992 1751040 c1748992)
+theorem r1751040_1755136 : Chunk 1751040 1755136 := join (fromBlock 1751040 1753088 c1751040) (fromBlock 1753088 1755136 c1753088)
+theorem r1755136_1759232 : Chunk 1755136 1759232 := join (fromBlock 1755136 1757184 c1755136) (fromBlock 1757184 1759232 c1757184)
+theorem r1759232_1763328 : Chunk 1759232 1763328 := join (fromBlock 1759232 1761280 c1759232) (fromBlock 1761280 1763328 c1761280)
+theorem r1763328_1767424 : Chunk 1763328 1767424 := join (fromBlock 1763328 1765376 c1763328) (fromBlock 1765376 1767424 c1765376)
+theorem r1767424_1771520 : Chunk 1767424 1771520 := join (fromBlock 1767424 1769472 c1767424) (fromBlock 1769472 1771520 c1769472)
+theorem r1771520_1775616 : Chunk 1771520 1775616 := join (fromBlock 1771520 1773568 c1771520) (fromBlock 1773568 1775616 c1773568)
+theorem r1775616_1779712 : Chunk 1775616 1779712 := join (fromBlock 1775616 1777664 c1775616) (fromBlock 1777664 1779712 c1777664)
+theorem r1779712_1783808 : Chunk 1779712 1783808 := join (fromBlock 1779712 1781760 c1779712) (fromBlock 1781760 1783808 c1781760)
+theorem r1783808_1787904 : Chunk 1783808 1787904 := join (fromBlock 1783808 1785856 c1783808) (fromBlock 1785856 1787904 c1785856)
+theorem r1787904_1792000 : Chunk 1787904 1792000 := join (fromBlock 1787904 1789952 c1787904) (fromBlock 1789952 1792000 c1789952)
+theorem r1792000_1796096 : Chunk 1792000 1796096 := join (fromBlock 1792000 1794048 c1792000) (fromBlock 1794048 1796096 c1794048)
+theorem r1796096_1800192 : Chunk 1796096 1800192 := join (fromBlock 1796096 1798144 c1796096) (fromBlock 1798144 1800192 c1798144)
+theorem r1800192_1804288 : Chunk 1800192 1804288 := join (fromBlock 1800192 1802240 c1800192) (fromBlock 1802240 1804288 c1802240)
+theorem r1804288_1808384 : Chunk 1804288 1808384 := join (fromBlock 1804288 1806336 c1804288) (fromBlock 1806336 1808384 c1806336)
+theorem r1808384_1812480 : Chunk 1808384 1812480 := join (fromBlock 1808384 1810432 c1808384) (fromBlock 1810432 1812480 c1810432)
+theorem r1812480_1816576 : Chunk 1812480 1816576 := join (fromBlock 1812480 1814528 c1812480) (fromBlock 1814528 1816576 c1814528)
+theorem r1816576_1820672 : Chunk 1816576 1820672 := join (fromBlock 1816576 1818624 c1816576) (fromBlock 1818624 1820672 c1818624)
+theorem r1820672_1824768 : Chunk 1820672 1824768 := join (fromBlock 1820672 1822720 c1820672) (fromBlock 1822720 1824768 c1822720)
+theorem r1824768_1828864 : Chunk 1824768 1828864 := join (fromBlock 1824768 1826816 c1824768) (fromBlock 1826816 1828864 c1826816)
+theorem r1828864_1832960 : Chunk 1828864 1832960 := join (fromBlock 1828864 1830912 c1828864) (fromBlock 1830912 1832960 c1830912)
+theorem r1832960_1837056 : Chunk 1832960 1837056 := join (fromBlock 1832960 1835008 c1832960) (fromBlock 1835008 1837056 c1835008)
+theorem r1837056_1841152 : Chunk 1837056 1841152 := join (fromBlock 1837056 1839104 c1837056) (fromBlock 1839104 1841152 c1839104)
+theorem r1841152_1845248 : Chunk 1841152 1845248 := join (fromBlock 1841152 1843200 c1841152) (fromBlock 1843200 1845248 c1843200)
+theorem r1845248_1849344 : Chunk 1845248 1849344 := join (fromBlock 1845248 1847296 c1845248) (fromBlock 1847296 1849344 c1847296)
+theorem r1726464_1734656 : Chunk 1726464 1734656 := join r1726464_1730560 r1730560_1734656
+theorem r1734656_1742848 : Chunk 1734656 1742848 := join r1734656_1738752 r1738752_1742848
+theorem r1742848_1751040 : Chunk 1742848 1751040 := join r1742848_1746944 r1746944_1751040
+theorem r1751040_1759232 : Chunk 1751040 1759232 := join r1751040_1755136 r1755136_1759232
+theorem r1759232_1767424 : Chunk 1759232 1767424 := join r1759232_1763328 r1763328_1767424
+theorem r1767424_1775616 : Chunk 1767424 1775616 := join r1767424_1771520 r1771520_1775616
+theorem r1775616_1783808 : Chunk 1775616 1783808 := join r1775616_1779712 r1779712_1783808
+theorem r1783808_1792000 : Chunk 1783808 1792000 := join r1783808_1787904 r1787904_1792000
+theorem r1792000_1800192 : Chunk 1792000 1800192 := join r1792000_1796096 r1796096_1800192
+theorem r1800192_1808384 : Chunk 1800192 1808384 := join r1800192_1804288 r1804288_1808384
+theorem r1808384_1816576 : Chunk 1808384 1816576 := join r1808384_1812480 r1812480_1816576
+theorem r1816576_1824768 : Chunk 1816576 1824768 := join r1816576_1820672 r1820672_1824768
+theorem r1824768_1832960 : Chunk 1824768 1832960 := join r1824768_1828864 r1828864_1832960
+theorem r1832960_1841152 : Chunk 1832960 1841152 := join r1832960_1837056 r1837056_1841152
+theorem r1841152_1849344 : Chunk 1841152 1849344 := join r1841152_1845248 r1845248_1849344
+theorem r1726464_1742848 : Chunk 1726464 1742848 := join r1726464_1734656 r1734656_1742848
+theorem r1742848_1759232 : Chunk 1742848 1759232 := join r1742848_1751040 r1751040_1759232
+theorem r1759232_1775616 : Chunk 1759232 1775616 := join r1759232_1767424 r1767424_1775616
+theorem r1775616_1792000 : Chunk 1775616 1792000 := join r1775616_1783808 r1783808_1792000
+theorem r1792000_1808384 : Chunk 1792000 1808384 := join r1792000_1800192 r1800192_1808384
+theorem r1808384_1824768 : Chunk 1808384 1824768 := join r1808384_1816576 r1816576_1824768
+theorem r1824768_1841152 : Chunk 1824768 1841152 := join r1824768_1832960 r1832960_1841152
+theorem r1726464_1759232 : Chunk 1726464 1759232 := join r1726464_1742848 r1742848_1759232
+theorem r1759232_1792000 : Chunk 1759232 1792000 := join r1759232_1775616 r1775616_1792000
+theorem r1792000_1824768 : Chunk 1792000 1824768 := join r1792000_1808384 r1808384_1824768
+theorem r1824768_1849344 : Chunk 1824768 1849344 := join r1824768_1841152 r1841152_1849344
+theorem r1726464_1792000 : Chunk 1726464 1792000 := join r1726464_1759232 r1759232_1792000
+theorem r1792000_1849344 : Chunk 1792000 1849344 := join r1792000_1824768 r1824768_1849344
+theorem r1726464_1849344 : Chunk 1726464 1849344 := join r1726464_1792000 r1792000_1849344
+
+end Juggler
