@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-001932-0D10-JugglerCubeRootStoppingTimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "2ba2127d400e9218e2122a6983bb22fd14f7f9f92f3019d07be9a3ac534301a3",
+      "source": {
+        "revision": "876b44c68199c250d646921210febbc7f37e3dca",
+        "path": "README.md",
+        "sha256": "35ae639d98cf0cd6e0f92c51b3bca727cb0888dc06b9a44b24f1c49bd4728f6a",
+        "authors": [
+          "James C. McMahon"
+        ],
+        "locator": "OEIS A383135, revision twenty-four, lines five through seven, reported test in the second sentence of line seven.",
+        "prior_credit": "James C. McMahon added the conjecture and test range to the OEIS entry he wrote with Vikram Prasad. Prasad introduced the map and supplied the Python code. McMahon supplied the table and Mathematica code. Sudharsan Rajendiran stated the general problem in Lean in Open Math Agents."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $x$, put $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$ if $x$ is even and $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$ if $x$ is odd. Write $F^0(x)=x$ and $F^{k+1}(x)=F^k(F(x))$.\n\nFor every integer $1\\le x\\le 7{,}892{,}481$, there is an integer $k\\ge0$ such that $F^k(x)=1$.",
+          "title": "The tested range of the cube root juggler map",
+          "value": "The finite statement asks for a certificate covering every tested starting value. The integer formulation avoids rounding errors even on very large intermediate values."
+        },
+        "zh": {
+          "statement": "对正整数 $x$，若 $x$ 为偶数，令 $F(x)=\\lfloor\\sqrt[3]{x}\\rfloor$，若 $x$ 为奇数，令 $F(x)=\\lfloor\\sqrt[3]{x^4}\\rfloor$。规定 $F^0(x)=x$，$F^{k+1}(x)=F^k(F(x))$。\n\n对每个整数 $1\\le x\\le 7{,}892{,}481$，都存在整数 $k\\ge0$ 使得 $F^k(x)=1$。",
+          "title": "立方根杂耍映射在原文测试范围内的收敛性",
+          "value": "有限命题要求逐一覆盖原文测试的所有起点。整数表述能避免很大的中间值带来的舍入误差。"
+        }
+      }
+    }
+  }
 }
